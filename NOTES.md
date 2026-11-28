@@ -1,10 +1,6 @@
-PianoPro 1.0.1
+PianoPro 1.0.2
 
-- Microphone recording works on more phones: it falls back to the standard microphone, and shows a message instead of stopping if another app is using it.
-- Overdubs in the studio now line up with the other tracks using the speaker's own timing.
-- A recording in progress is saved if you leave PianoPro.
-- The metronome button always shows whether the click is playing.
-- Damaged MIDI files give a clear message when you import them.
-- Falling-note sparks show again after restarting or looping a lesson.
+- Fixed: on some phones the keys made no sound at first. If the phone refuses PianoPro's low-latency audio output, it now switches to a standard output instead of staying silent, reopens the output after any audio error, and restarts it automatically if no sound has played for a few seconds.
+- The sound you last chose now loads first, so you can start playing sooner.
 
 Android 10 or later. SHA-256 (PianoPro.apk): see SHA256SUMS.
