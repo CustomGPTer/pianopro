@@ -1,6 +1,6 @@
-PianoPro 1.0.2
+PianoPro 1.0.3.
 
-- Fixed: on some phones the keys made no sound at first. If the phone refuses PianoPro's low-latency audio output, it now switches to a standard output instead of staying silent, reopens the output after any audio error, and restarts it automatically if no sound has played for a few seconds.
-- The sound you last chose now loads first, so you can start playing sooner.
+- 45 fixes and improvements to the sound engine, recording, MIDI keyboards and phone calls.
+- MIDI notes are released when a keyboard disconnects, and audio pauses properly for calls and other apps.
 
-Android 10 or later. SHA-256 (PianoPro.apk): see SHA256SUMS.
+Installs over the earlier version and keeps everything.
