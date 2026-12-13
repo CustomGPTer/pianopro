@@ -1,7 +1,32 @@
-# PianoPro
+<p align="center"><img src="screens/pianopro-icon.svg" width="96" height="96" alt="PianoPro icon"></p>
 
-A private, offline piano for Android 10 and later: a 16-layer concert grand, 17 sounds, lessons with 60 free songs and falling notes, a four-track recorder, MIDI keyboards, metronome and ear training. No adverts, no account and no internet permission.
+<h1 align="center">PianoPro</h1>
 
-**Website and download:** https://torusapps.com/pianopro/
+<p align="center"><b>Concert grand piano with lessons, songs and a studio.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
 
-Developed by Jonathan Jackson · hello@torusapps.com
+<p align="center"><a href="https://torusapps.com/pianopro/"><b>Download PianoPro APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/pianopro/privacy/">Privacy policy</a></p>
+
+<p align="center"><img src="screens/pianopro-1.webp" width="380" alt="PianoPro screen 1"> <img src="screens/pianopro-2.webp" width="380" alt="PianoPro screen 2"></p>
+
+## About PianoPro
+
+PianoPro is a full piano: a 16-layer concert grand and sixteen more sounds, lessons with 60 free songs, falling notes and sheet music, a four-track recorder with WAV, M4A and MIDI export, MIDI keyboards, metronome and ear training. It has no internet permission.
+
+## Download the PianoPro APK
+
+- **Official download:** [torusapps.com/pianopro](https://torusapps.com/pianopro/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/pianopro/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
+
+Full details: [privacy policy](https://torusapps.com/pianopro/privacy/) and [terms of use](https://torusapps.com/pianopro/terms/).
+
+---
+
+PianoPro is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
